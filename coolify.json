@@ -1,0 +1,6 @@
+   "storages": {
+     "workspace": {
+       "mount": "/workspace",
+       "volume_name": "my-shared-volume"
+     }
+   }
