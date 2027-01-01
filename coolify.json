@@ -1,6 +1,27 @@
-   "storages": {
-     "workspace": {
-       "mount": "/workspace",
-       "volume_name": "my-shared-volume"
-     }
-   }
+{
+    "$schema": "https://cdn.coollabs.io/coolify/schemas/coolify.v1.json",
+    "version": 1,
+    "resources": {
+        "workspace-test": {
+            "type": "application",
+            "image": {
+                "name": "nginx",
+                "tag": "alpine"
+            },
+            "ports": {
+                "exposes": "80"
+            },
+            "storages": {
+                "workspace": {
+                    "mount": "/workspace",
+                    "volume_name": "my-shared-volume"
+                }
+            }
+        }
+    },
+    "environments": {
+        "production": {
+            "branch": "main"
+        }
+    }
+}
