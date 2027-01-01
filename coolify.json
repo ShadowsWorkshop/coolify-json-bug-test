@@ -4,6 +4,9 @@
     "resources": {
         "workspace-test": {
             "type": "application",
+            "build": {
+                "pack": "dockerimage"
+            },
             "image": {
                 "name": "nginx",
                 "tag": "alpine"
